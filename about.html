@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="color-scheme" content="light dark" />
+    <meta name="color-scheme" content="dark" />
     <meta name="description" content="Trucker Chris — videos, podcasts, free apps for drivers, the merch store, and every place to follow along. Plus Starlink and Google Fi referral deals." />
     <link rel="icon" href="data:," />
     <title>TruckerChris Social Hub</title>
@@ -31,26 +31,6 @@
         --hero-shade: linear-gradient(100deg, rgba(5,8,12,.93) 30%, rgba(5,8,12,.62) 62%, rgba(5,8,12,.28) 100%);
         --shadow: 0 18px 40px rgba(0,0,0,.45);
         color-scheme: dark;
-      }
-      @media (prefers-color-scheme: light) {
-        :root {
-          --bg: #edf0f3;
-          --bg-soft: #e4e9ed;
-          --panel: #ffffff;
-          --panel-2: #f4f7f9;
-          --line: #cfd8df;
-          --ink: #131a21;
-          --muted: #4d5f6d;
-          --faint: #71848f;
-          --amber: #e08a00;
-          --amber-deep: #c96f00;
-          --amber-ink: #ffffff;
-          --sky: #0b6fc4;
-          --mint: #0d8a58;
-          --hero-shade: linear-gradient(100deg, rgba(5,8,12,.90) 30%, rgba(5,8,12,.58) 62%, rgba(5,8,12,.25) 100%);
-          --shadow: 0 18px 40px rgba(20,35,50,.16);
-          color-scheme: light;
-        }
       }
 
       html { scroll-behavior: smooth; }
@@ -124,7 +104,6 @@
       }
       .btn:active { transform: scale(.98); }
       .btn-amber { background: linear-gradient(180deg, var(--amber), var(--amber-deep)); color: var(--amber-ink); }
-      @media (prefers-color-scheme: light) { .btn-amber { color: #fff; } }
       .btn-ghost { background: rgba(10,16,22,.35); border-color: rgba(255,255,255,.45); color: #fff; backdrop-filter: blur(4px); }
       .btn-ghost:hover { border-color: #fff; }
       .hero-stats { display: flex; flex-wrap: wrap; gap: 10px 26px; margin-top: 34px; }
@@ -234,7 +213,6 @@
         color: var(--amber-ink); background: var(--amber);
         padding: 4px 10px; border-radius: 6px; margin-bottom: 14px;
       }
-      @media (prefers-color-scheme: light) { .pod .when { color: #fff; } }
       .pod h3 { font-family: "Barlow Condensed", sans-serif; font-size: 27px; font-weight: 700; line-height: 1.05; text-transform: uppercase; }
       .pod p { color: var(--muted); font-size: 15.5px; margin-top: 8px; flex: 1 1 auto; }
       .pod a.listen {
