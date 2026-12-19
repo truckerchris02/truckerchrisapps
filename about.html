@@ -261,6 +261,10 @@
       .bands a:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
       .music-note { color: var(--muted); margin-top: 16px; max-width: 44em; }
 
+      /* ---------- Donate (bottom) ---------- */
+      .donate-bottom { background: var(--bg-soft); border-top: 1px solid var(--line); padding: 22px 0 34px; }
+      .donate-bottom .wrap { padding-top: 0; padding-bottom: 0; }
+
       /* ---------- Footer ---------- */
       footer { margin-top: 64px; border-top: 1px solid var(--line); background: var(--bg-soft); }
       footer .wrap { padding-top: 34px; padding-bottom: 40px; display: flex; flex-wrap: wrap; gap: 18px 34px; align-items: flex-start; justify-content: space-between; }
@@ -482,11 +486,6 @@
             <span><span class="nm">Web Apps</span><br /><span class="ds">Free tools that run right in your browser and install to your home screen — no app store needed.</span></span>
             <span class="go">→</span>
           </a>
-          <a class="wide-card" href="https://www.paypal.me/TruckerChris02" target="_blank" rel="noopener">
-            <span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><text x="12" y="18.5" text-anchor="middle" font-family="Barlow, sans-serif" font-size="17" font-weight="700" font-style="italic">P</text></svg></span>
-            <span><span class="nm">PayPal</span><br /><span class="ds">If you like what I do you can donate here.</span></span>
-            <span class="go">→</span>
-          </a>
         </div>
         <div class="lane" aria-hidden="true"></div>
       </section>
@@ -536,6 +535,17 @@
         </nav>
       </div>
     </footer>
+
+    <!-- ================= PAYPAL (BOTTOM) ================= -->
+    <div class="donate-bottom">
+      <div class="wrap">
+        <a class="wide-card" href="https://www.paypal.me/TruckerChris02" target="_blank" rel="noopener">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><text x="12" y="18.5" text-anchor="middle" font-family="Barlow, sans-serif" font-size="17" font-weight="700" font-style="italic">P</text></svg></span>
+          <span><span class="nm">PayPal</span><br /><span class="ds">If you like what I do you can donate here.</span></span>
+          <span class="go">→</span>
+        </a>
+      </div>
+    </div>
 
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
