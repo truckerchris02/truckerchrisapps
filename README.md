@@ -17,7 +17,7 @@ Apps that combine several tools.
 | App | Version | Package | Description | Release asset |
 | --- | --- | --- | --- | --- |
 | Music Hub | 1.4.0 | `com.truckerchris.musichub` | Music and podcast hub with latest/oldest feed sort | [MusicHub-v1.4.apk](https://github.com/truckerchris02/truckerchrisapps/releases/download/music-hub-v1.4.0/MusicHub-v1.4.apk) |
-| Rig Hub Plus | 2.1 | `com.truckerchris.righub` | Rig Nav, Trip Logger, Weather, Walmart Store Finder, Tandem Slide, Hazmat Helper, Inspection and RigCare in one app | [RigHubPlus-v2.1.apk](https://github.com/truckerchris02/truckerchrisapps/releases/download/rig-hub-plus-v2.1/RigHubPlus-v2.1.apk) |
+| Rig Hub Plus | 2.2 | `com.truckerchris.righub` | Rig Nav, Truck Stop Guide, Weather, Walmart Store Finder, Tandem Slide, Hazmat Helper, Inspection and RigCare in one app | [RigHubPlus-v2.2.apk](https://github.com/truckerchris02/truckerchrisapps/releases/download/rig-hub-plus-v2.2/RigHubPlus-v2.2.apk) |
 
 ### Single Apps
 
